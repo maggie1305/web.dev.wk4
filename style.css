@@ -1,0 +1,82 @@
+/* Global styles */
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  line-height: 1.6;
+}
+
+/* Header with Flexbox */
+.header {
+  background: #007acc;
+  color: #fff;
+  padding: 1rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.nav a {
+  color: white;
+  margin-left: 1rem;
+  text-decoration: none;
+}
+
+.nav a:hover {
+  text-decoration: underline;
+}
+
+/* Main layout using CSS Grid */
+.main-container {
+  display: grid;
+  grid-template-columns: 3fr 1fr; /* main content + sidebar */
+  gap: 20px;
+  padding: 20px;
+}
+
+.content {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr); /* 2-column grid */
+  gap: 20px;
+}
+
+.card {
+  background: #f4f4f4;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+/* Sidebar */
+.sidebar {
+  background: #eee;
+  padding: 20px;
+  border-radius: 8px;
+}
+
+/* Footer */
+.footer {
+  text-align: center;
+  background: #007acc;
+  color: white;
+  padding: 10px;
+}
+
+/* Responsive breakpoints */
+@media (max-width: 768px) {
+  .main-container {
+    grid-template-columns: 1fr; /* stack content and sidebar */
+  }
+
+  .content {
+    grid-template-columns: 1fr; /* single column for articles */
+  }
+
+  .header {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .nav {
+    margin-top: 10px;
+  }
+}
